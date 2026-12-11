@@ -1,6 +1,5 @@
 import streamlit as st
 
-st.set_page_config(page_title="BMI Calculator", page_icon="💪")
 
 st.title("💪 BMI Calculator")
 st.write("Find out your Body Mass Index in seconds.")
